@@ -1,4 +1,4 @@
-# ElasticSearch 
+* # ElasticSearch 
 
 ## ElasticSearch là gì?
 * Là mã nguồn mở kế thừa và phát triển từ Lucene Apache.
@@ -15,9 +15,9 @@
 
 ## Ưu điểm và nhược điểm của ElasticSearch.
 * Ưu điểm
-* * Hiệu năng của ElasticSearch rất cao nhờ được phát triển dựa trên lucene một open sourc có khả năng đánh chỉ mục và tìm kiếm cực khi mạnh cho văn bản.
-* * Xắp xếp kết quả truy vấn liên quan tới nhau.
-* * Hưu ích để tạo ra số liệu thống kê tổng hợp.
++ Hiệu năng của ElasticSearch rất cao nhờ được phát triển dựa trên lucene một open sourc có khả năng đánh chỉ mục và tìm kiếm cực khi mạnh cho văn bản.
++ Xắp xếp kết quả truy vấn liên quan tới nhau.
++ Hưu ích để tạo ra số liệu thống kê tổng hợp.
 * Nhược điểm
-* * Không nên sử dụng trong môi trường dữ liệu được khi thường xuyên.
++ Không nên sử dụng trong môi trường dữ liệu được khi thường xuyên.
 ## DEMO
