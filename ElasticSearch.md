@@ -28,10 +28,10 @@
 
 ## Indexing và Searching trong ElasticSearch
 + Indexing:
-a > Khi lưu trữ document, ES sử dụng inverted index, map các thuật ngữ/từ khóa xuất hiện trong document này tới chính document đó.
+> Khi lưu trữ document, ES sử dụng inverted index, map các thuật ngữ/từ khóa xuất hiện trong document này tới chính document đó.
 ![](https://media.licdn.com/mpr/mpr/shrinknp_800_800/AAEAAQAAAAAAAAk6AAAAJDgzMTU0NTRkLWI1NzctNGI4NC1hMDQ1LWUwZGIxYTJiMjc3ZQ.png)
-a > Khi sử dụng inverted index, nó có thể tìm kiếm thông qua terms như một binary tree (sử dụng thứ tự chữ cái) làm giảm thời gian tìm kiếm.
+> Khi sử dụng inverted index, nó có thể tìm kiếm thông qua terms như một binary tree (sử dụng thứ tự chữ cái) làm giảm thời gian tìm kiếm.
 + Searching:
-ElasticSearch sử dụng một REST API cho việc tìm kiếm và lưu trữ document. 
+> ElasticSearch sử dụng một REST API cho việc tìm kiếm và lưu trữ document. 
 ![](https://media.licdn.com/mpr/mpr/shrinknp_800_800/AAEAAQAAAAAAAAg8AAAAJDU2MjA0ZWM4LTRmNTYtNDZhNy1hOGY1LTdlMGUxZmY0OWQ0Ng.png)
-a > Khi bạn gửi một query đến ES cluster, query sẽ nhấn một trong các node và sau đó nó xác định shard nào nên được truy vấn. Sau đó, “query coordinator” node gửi query cho mỗi shard để thực hiện truy vấn song song. Sau khi lần lượt từng node trả lời các truy vấn với các kết quả từng phần, node sẽ merge kết quả và gửi trở lại cho user. Một trong những điều làm cho ES query document rất nhanh chính là nó đã được thực hiện truy vấn song song theo mặc định (đi qua shard).
+> Khi bạn gửi một query đến ES cluster, query sẽ nhấn một trong các node và sau đó nó xác định shard nào nên được truy vấn. Sau đó, “query coordinator” node gửi query cho mỗi shard để thực hiện truy vấn song song. Sau khi lần lượt từng node trả lời các truy vấn với các kết quả từng phần, node sẽ merge kết quả và gửi trở lại cho user. Một trong những điều làm cho ES query document rất nhanh chính là nó đã được thực hiện truy vấn song song theo mặc định (đi qua shard).
