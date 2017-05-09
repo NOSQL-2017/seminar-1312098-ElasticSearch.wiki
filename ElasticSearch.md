@@ -24,15 +24,18 @@
 + Xắp xếp kết quả truy vấn liên quan tới nhau.
 + Hưu ích để tạo ra số liệu thống kê tổng hợp.
 ### Nhược điểm
-+ Không nên sử dụng trong môi trường dữ liệu được khi thường xuyên.
+ Không nên sử dụng trong môi trường dữ liệu được khi thường xuyên.
 
 ## Các khái niệm cơ bản trong ElasticSearch.
-+ Cluster: Một tập hợp Nodes (servers) chứa tất cả các dữ liệu.
-+ Node: Một server duy nhất chứa một số dữ liệu và tham gia vào cluster’s indexing and querying.
-+ Index: Mỗi ES Index là 1 tập hợp các documents.
-+ Shards: Tập con các documents của 1 Index. Một Index có thể được chia thành nhiều shard.
++ Node: Một server duy nhất chứa một số dữ liệu và tham gia vào quá trình lập chỉ mục và tìm kiếm của cluster.
++ Cluster: Một tập hợp Nodes (servers) chứa tất cả dữ liệu. Cung cấp khả năng lập chỉ mục và tìm kiếm dữ liệu trên tất cả các node.
++ Document: tập hợp các thuộc tính của đối tượng và lưu trữ dưới dạng JSON.
++ Index: tập hợp các document và thuộc tính của document. Index cũng sử dụng khái niệm shard để tăng hiệu năng.
++ Shards: tập các index được biểu diễn theo chiều ngang và chia ra các shard. Mỗi shard sẽ chứa tập document 
 + Type: Một định nghĩa về schema of a Document bên trong một Index (Index có thể có nhiều type).
-+ Document: Một JSON object với một số dữ liệu. Đây là basic information unit trong ES.
+
+### So sánh ElasticSearch và cơ sở dữ liệu quan hệ 
+![](https://cdn-images-1.medium.com/max/800/1*Nn7HvcGtJFIWpSDgFJqVqA.png)
 
 ## Indexing và Searching trong ElasticSearch
 + Indexing:
